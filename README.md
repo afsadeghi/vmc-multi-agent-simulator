@@ -1,19 +1,13 @@
 # VMC Multi-Agent Simulator
 
-Simulatore HVAC basato su agenti per ventilazione meccanica controllata (VMC).
+Simulatore HVAC per qualità aria indoor (CO₂, umidità) con controllo VMC.
 
 ## Features
-
 - Simulazione CO₂ e umidità
 - Controllo VMC (bassa / media / alta)
 - Deumidificatore
 - Comportamento occupanti
-- Apertura finestra
-- Costo energetico
-
-## Obiettivo
-
-Studio di strategie di controllo per qualità aria indoor (IAQ) e consumo energetico.
+- Analisi costo energetico
 
 ## Run
 
